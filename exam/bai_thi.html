@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trung tâm đào tạo CNTT</title>
+
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f8; }
+    nav { background: #1f4e79; padding: 12px 24px; }
+    nav a { color: #fff; margin-right: 16px; text-decoration: none; }
+    .container { max-width: 800px; margin: 24px auto; background: #fff; padding: 24px; border-radius: 8px; }
+    img { display: block; width: 200px; height: 80px; margin-bottom: 16px; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+    th { background: #e8eef5; }
+    .field { display: flex; align-items: center; margin-top: 14px; }
+    .field label { width: 122px; flex-shrink: 0; }
+    .field input, .field select { box-sizing: border-box; width: 340px; height: 34px; padding: 6px 8px;
+      border: 1px solid #767676; border-radius: 2px; font: inherit; font-size: 16px; background: #fff; }
+    .btn { background: #1f4e79; color: #fff; border: none; padding: 8px 16px; border-radius: 4px; cursor: pointer; margin-top: 16px; }
+    footer { text-align: center; color: #666; padding: 16px; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#home">Trang chủ</a>
+    <a href="#courses">Khóa học</a>
+    <a href="#register">Đăng ký</a>
+  </nav>
+
+
+  <div class="container" id="home">
+    <img src="logo.png" alt="Logo trung tâm đào tạo CNTT">
+    <h1>Trung tâm Đào tạo CNTT</h1>
+    <p>Trung tâm chuyên đào tạo lập trình, quản trị hệ thống và an toàn thông tin.</p>
+
+
+    <section id="courses">
+      <h2>Danh sách khóa học</h2>
+      <!-- CÂU 4: Hoàn thành bảng dữ liệu gồm:
+           - thead: 3 cột "Mã khóa", "Tên khóa học", "Thời lượng"
+           - tbody: 3 dòng dữ liệu tùy chọn -->
+      <table>
+        <thead>
+          <tr>
+            <th>Mã khóa</th>
+            <th>Tên khóa học</th>
+            <th>Thời lượng</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HTML01</td>
+            <td>HTML và CSS cơ bản</td>
+            <td>40 giờ</td>
+          </tr>
+          <tr>
+            <td>JS01</td>
+            <td>JavaScript nâng cao</td>
+            <td>60 giờ</td>
+          </tr>
+          <tr>
+            <td>PY01</td>
+            <td>Python cho người mới</td>
+            <td>50 giờ</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- CÂU 5: Thêm liên kết "Xem thêm" dẫn tới https://example.com, mở trong tab mới -->
+    </section>
+      <a href="https://example.com">Xem thêm (mở tab mới)</a>
+    <section id="register">
+      <h2>Đăng ký học</h2>
+      <form>
+
+        <div class="field">
+          <label for="input">Họ và tên</label required >
+          <input type="text" id="hoten" name="ho_ten">
+        </div>
+
+        <div class="field">
+          <label for="input">Email</label required>
+          <input type="text" id="email" name="email">
+        </div>
+        <div class="field">
+        <label for="khoahoc">Khóa học:</label>
+        <select id="khoahoc" name="khoa_hoc" required>
+          <option value="">-- Chọn khóa học -- ▼</option>
+          <option value="HTML01">HTML và CSS cơ bản</option>
+          <option value="JS01">JavaScript nâng cao</option>
+          <option value="PY01">Python cho người mới</option>
+        </select>
+        </div>
+
+        <button type="submit">Đăng ký</button>
+
+      </form>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>© 2026 Trung tâm Đào tạo CNTT</p>
+  </footer>
+
+</body>
+</html>
